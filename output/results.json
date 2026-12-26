@@ -1,0 +1,62 @@
+{
+ "we_holdout_2026": {
+  "brier": 0.1584,
+  "brier_coinflip": 0.25,
+  "max_calibration_gap": 0.009
+ },
+ "state_checks": {
+  "WE bottom 9, tied, 0 out, empty": 0.612,
+  "WE top 1, tied, 0 out, empty": 0.472,
+  "WE top 7, batting team up 3": 0.906,
+  "LI bottom 9, tied, 0 out, empty": 1.883,
+  "LI bottom 9, down 1, 2 out, bases loaded": 10.915,
+  "LI top 9, batting team down 3, 0 out, empty (save situation, 3-run lead)": 0.421,
+  "LI top 8, tied, 0 out, empty": 1.684,
+  "LI top 6, batting team down 7": 0.208
+ },
+ "we_monotone_in_lead": true,
+ "we_falls_with_outs": true,
+ "share_reliever_pa_with_quality": 0.9929,
+ "H1": {
+  "mean_E": 0.246,
+  "ci95": [
+   0.237,
+   0.253
+  ],
+  "label": "CONFIRMED",
+  "mean_E_prev_quality": 0.207
+ },
+ "H2": {
+  "r_split_half": 0.724,
+  "ci95": [
+   0.635,
+   0.795
+  ],
+  "n": 120,
+  "spearman_brown_full_season": 0.84,
+  "label": "CONFIRMED"
+ },
+ "H3": {
+  "r_year_to_year": 0.133,
+  "ci95": [
+   -0.081,
+   0.312
+  ],
+  "n_pairs": 90,
+  "label": "NOT CONFIRMED"
+ },
+ "best_two_vs_others": {
+  "best two": {
+   "avg_li": 1.398,
+   "share_low": 0.452,
+   "share_high": 0.363,
+   "n_relievers": 240.0
+  },
+  "others": {
+   "avg_li": 1.006,
+   "share_low": 0.599,
+   "share_high": 0.24,
+   "n_relievers": 938.0
+  }
+ }
+}

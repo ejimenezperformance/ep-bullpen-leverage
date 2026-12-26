@@ -1,0 +1,6 @@
+ctx,pa,avg_li,share_by_best_two,share_of_best_two_workload
+"6th-8th, LI 1.5+",41774,2.536,0.233,0.179
+"9th or later, lead of 1-2",15875,2.844,0.453,0.132
+"9th or later, lead of 3-4",10405,0.512,0.422,0.081
+blowout (lead 5+ or down 4+),95126,0.122,0.08,0.141
+other,147030,0.948,0.172,0.467

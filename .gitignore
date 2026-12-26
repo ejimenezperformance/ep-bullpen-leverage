@@ -1,3 +1,4 @@
 data/raw/
 __pycache__/
 .pytest_cache/
+output/reliever_pa.parquet

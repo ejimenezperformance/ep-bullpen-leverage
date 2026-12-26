@@ -1,0 +1,31 @@
+team,E_pooled,wins_vs_random_per_season,wins_lost_vs_perfect_per_season,wins_vs_median_team_per_season
+Seattle Mariners,0.328,0.85,1.742,0.557
+Miami Marlins,0.327,1.115,2.298,0.001
+San Diego Padres,0.319,1.311,2.802,-0.503
+Boston Red Sox,0.315,0.886,1.926,0.374
+Cleveland Guardians,0.308,0.915,2.058,0.242
+New York Yankees,0.308,0.75,1.687,0.612
+Milwaukee Brewers,0.306,1.019,2.315,-0.015
+Atlanta Braves,0.302,0.837,1.935,0.364
+Houston Astros,0.293,0.937,2.263,0.036
+Minnesota Twins,0.291,1.026,2.496,-0.197
+New York Mets,0.287,0.894,2.224,0.075
+Arizona Diamondbacks,0.286,0.921,2.301,-0.001
+San Francisco Giants,0.277,0.876,2.284,0.015
+Texas Rangers,0.275,0.927,2.45,-0.15
+Toronto Blue Jays,0.27,0.779,2.104,0.195
+Philadelphia Phillies,0.265,0.896,2.485,-0.185
+Pittsburgh Pirates,0.261,0.946,2.676,-0.377
+Tampa Bay Rays,0.256,0.868,2.518,-0.219
+Athletics,0.246,0.877,2.682,-0.383
+Colorado Rockies,0.217,0.765,2.758,-0.459
+Los Angeles Angels,0.213,0.512,1.886,0.413
+Cincinnati Reds,0.204,0.553,2.157,0.142
+Los Angeles Dodgers,0.188,0.608,2.63,-0.331
+St. Louis Cardinals,0.186,0.514,2.257,0.042
+Washington Nationals,0.18,0.617,2.813,-0.513
+Chicago White Sox,0.179,0.608,2.782,-0.483
+Baltimore Orioles,0.179,0.568,2.611,-0.311
+Chicago Cubs,0.165,0.431,2.173,0.126
+Kansas City Royals,0.142,0.34,2.049,0.25
+Detroit Tigers,0.121,0.372,2.705,-0.405
